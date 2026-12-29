@@ -17,7 +17,7 @@ class App(tk.Tk):
     def __init__(self):
         super().__init__()
         self.title("Cricket Score Tracker")
-        self.geometry("760x560")
+        self.geometry("880x560")
         self.configure(bg="#0b3d2e")
         self.tracker = CricketScoreTracker()
         for name in TEAM:
